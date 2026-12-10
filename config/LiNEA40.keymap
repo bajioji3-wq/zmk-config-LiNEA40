@@ -57,7 +57,7 @@
         layers = <SCROLL>;
         input-processors =
             <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>,
-            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+            //スクロール方向を逆転,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
             <&zip_xy_scaler 1 3>,
             <&zip_xy_to_scroll_mapper>;
     };
@@ -145,15 +145,15 @@
 &kp LEFT_CONTROL                   &kp LEFT_ALT  &kp LEFT_COMMAND  &trans  &kp LC(LEFT)  &kp LC(RIGHT)    &trans  &trans                                &trans          &trans           &trans
             >;
 
-            sensor-bindings = <&mouse_scrl SCRL_LEFT SCRL_RIGHT>;
+            sensor-bindings = <&inc_dec_kp C_VOLUME_UP C_VOL_DN>;
         };
 
         FUNCTION {
             bindings = <
-&mt SQT DOUBLE_QUOTES  &kp AMPERSAND    &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS                    &kp PLUS   &kp NUMBER_7  &kp NUMBER_8  &kp N9        &kp ASTRK
-&kp UNDERSCORE         &kp DOLLAR       &kp PERCENT   &kp CARET             &kp COLON                                &kp MINUS  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp SLASH
-&kp QUESTION           &kp EXCLAMATION  &kp AT_SIGN   &kp HASH              &kp SEMICOLON                            &trans     &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &trans
-&kp SLASH              &trans           &trans        &trans                &trans                 &trans    &trans  &trans                   &kp NUMBER_0  &kp EQUAL     &kp INT_YEN
+&mt SQT DOUBLE_QUOTES  &kp AMPERSAND    &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS                    &kp INT_YEN    &kp NUMBER_7  &kp NUMBER_8  &kp N9        &kp SLASH
+&kp UNDERSCORE         &kp DOLLAR       &kp PERCENT   &kp CARET             &kp COLON                                &kp BACKSPACE  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &kp ASTRK
+&kp QUESTION           &kp EXCLAMATION  &kp AT_SIGN   &kp HASH              &kp SEMICOLON                            &kp N0         &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp MINUS
+&kp SLASH              &trans           &trans        &trans                &trans                 &trans    &trans  &trans                       &kp COMMA     &kp EQUAL     &kp PLUS
             >;
 
             sensor-bindings = <&inc_dec_kp LEFT RIGHT_ARROW>;
@@ -167,7 +167,7 @@
 &trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans          &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&mouse_scrl MOVE_X(10) MOVE_X(10)>;
+            sensor-bindings = <&mouse_scrl SCRL_LEFT SCRL_RIGHT>;
         };
 
         WEB {
